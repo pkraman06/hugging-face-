@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-core
+langchain-text-splitters
+langchain-experimental
+langgraph
+faiss-cpu
+chromadb
+pandas
+sqlalchemy
+gradio
+huggingface_hub
+sentence-transformers
+pydantic
